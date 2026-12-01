@@ -1,4 +1,4 @@
-# Secure File Encryption and Decryption System
+# Secure Vault: File Protection System
 
 **CB3491 – Cryptography and Cyber Security Mini Project**
 
